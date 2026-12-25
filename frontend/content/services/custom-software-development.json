@@ -1,0 +1,134 @@
+{
+  "seo": {
+    "title": "Custom Software Development in Kochi, Kerala | Helix24",
+    "description": "Helix24 in Kochi builds custom business software: billing, stock, job tracking and reports in one system, made for how your team works. Kerala and GCC."
+  },
+  "breadcrumb": "Custom Software Development",
+  "schema": {
+    "name": "Custom Software Development",
+    "serviceType": "Custom Software Development",
+    "areaServed": ["Kerala", "India", "United Arab Emirates", "Kuwait"]
+  },
+  "hero": {
+    "eyebrow": "Billing · Stock · Job tracking · Reports",
+    "title": "Custom Software Development in",
+    "highlight": "Kochi, Kerala",
+    "intro": "When your team keeps one thing in the billing software, another in Excel and the rest on WhatsApp, mistakes creep in. We build one system that follows the way your business already works.",
+    "primaryLabel": "Talk About Your Software",
+    "primaryHref": "/contact",
+    "secondaryLabel": "See the York Optics Project",
+    "secondaryHref": "/results/york-optics",
+    "whatsappMessage": "Hi Helix24, I would like to talk about custom software for my business."
+  },
+  "servicesSection": {
+    "title": "What we can build",
+    "intro": "You don't need all of it. Most businesses should start with the part that wastes the most time."
+  },
+  "services": [
+    {
+      "icons": ["3d-credit-card"],
+      "title": "Billing & Sales",
+      "text": "Quotes, invoices, part payments and returns, laid out the way your counter staff work."
+    },
+    {
+      "icons": ["3d-package"],
+      "title": "Stock",
+      "text": "What you have, where it is and who moved it, across one shop or several branches."
+    },
+    {
+      "icons": ["3d-gear"],
+      "title": "Jobs & Workshop",
+      "text": "Follow each order or repair from the day it comes in until the customer collects it, so nobody has to ring around to find out."
+    },
+    {
+      "icons": ["3d-page-facing-up"],
+      "title": "Customer Records",
+      "text": "Purchases, visits, documents and notes in one file, open only to the staff who need it."
+    },
+    {
+      "icons": ["3d-bar-chart"],
+      "title": "Reports for Owners",
+      "text": "Sales, cash, expenses and pending work for each branch, without waiting for someone to send a spreadsheet."
+    },
+    {
+      "icons": ["3d-electric-plug"],
+      "title": "Links to Your Other Tools",
+      "text": "Connections to WhatsApp, online payments, your website or your accounts software, where those tools allow it."
+    }
+  ],
+  "highlight": {
+    "title": "York Optics: one system for five shops and their lab",
+    "paragraphs": [
+      "York Optics runs five shops in Kuwait and a central lab that makes the glasses. We are building the software that connects them.",
+      "They wanted a system built around their own shops, forms and workshop, and one that belongs to them."
+    ],
+    "points": [
+      "Eye tests, prescriptions, purchases and repairs in one file, which any of the five shops can open.",
+      "Invoices in Arabic, part payments, returns and exchanges.",
+      "A job card follows each pair of glasses from the sale to the lab.",
+      "Every shop and the lab has its own stock, and each movement between them is recorded.",
+      "Daily cash counts, expenses, and profit and loss for each shop."
+    ],
+    "link": { "label": "Read about the York Optics project", "href": "/results/york-optics" }
+  },
+  "stepsTitle": "How a software project works",
+  "steps": [
+    {
+      "title": "See how you work",
+      "text": "We go through your forms, bills and spreadsheets, and ask your staff what slows them down."
+    },
+    {
+      "title": "Agree the first part",
+      "text": "You get a written scope, price and timeline for the part that will help most."
+    },
+    {
+      "title": "Build and try",
+      "text": "Your staff try each part on a test copy and tell us what to change before anyone depends on it."
+    },
+    {
+      "title": "Switch over",
+      "text": "We bring in the old records that can be moved, show your team how to use it, and stay on hand for fixes."
+    }
+  ],
+  "related": [
+    { "label": "York Optics project", "href": "/results/york-optics" },
+    { "label": "Website development", "href": "/web-development" },
+    { "label": "Mobile app development", "href": "/mobile-app-development" },
+    { "label": "Contact our team", "href": "/contact" }
+  ],
+  "faqTitle": "Custom software FAQs",
+  "faqs": [
+    {
+      "q": "Do I need custom software, or is ready-made software enough?",
+      "a": "If a ready-made package does most of what you need, buy it. It costs less and you can start this week. Custom software is worth a look when your staff keep a second record in Excel or on paper because the package doesn't fit, or when you pay for several tools that don't talk to each other. We will tell you if we think you should stay with what you have."
+    },
+    {
+      "q": "How much does custom software cost in Kerala?",
+      "a": "It depends on how many jobs the software does, how many branches and types of user there are, and whether old records have to be moved in. We price it in parts, so you can start with one, such as stock or job tracking, and add the rest later. You get a written scope and price before any work starts."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "That depends on the first part you choose. We give you a timeline once we have seen how you work, and you try each piece as it is ready instead of waiting for everything at the end."
+    },
+    {
+      "q": "Who owns the software?",
+      "a": "You do. The code and your data belong to your business, and we put that in writing."
+    },
+    {
+      "q": "Can you move our records from the old software?",
+      "a": "Usually, if your current software lets you export them, for example to Excel. We check a sample first and tell you what will and won't come across."
+    },
+    {
+      "q": "Will it work on phones and in more than one branch?",
+      "a": "Yes. We build it to open in a web browser, so staff can use a computer, tablet or phone, and every branch sees the same records. You decide what each person can see and change."
+    },
+    {
+      "q": "What happens after it goes live?",
+      "a": "We fix problems, keep it updated and add features, on a monthly plan or as needed. We agree how backups are handled before you start using it."
+    }
+  ],
+  "contact": {
+    "title": "Tell us what slows your team down",
+    "text": "Describe how you handle it today, even if that's a notebook or a spreadsheet. We will reply within 24 hours with questions and next steps."
+  }
+}

@@ -12,6 +12,7 @@ const coreRoutes: { path: string; updated: string }[] = [
   { path: '/web-development', updated: '2026-10-27' },
   { path: '/ecommerce-development', updated: '2026-10-27' },
   { path: '/mobile-app-development', updated: '2026-12-25' },
+  { path: '/custom-software-development', updated: '2026-12-25' },
   { path: '/branding-design', updated: '2026-10-27' },
   { path: '/results', updated: '2026-12-25' },
   { path: '/about', updated: '2026-10-27' },

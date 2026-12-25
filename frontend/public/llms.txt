@@ -1,6 +1,6 @@
 # Helix24 Solutions
 
-> Helix24 Solutions Pvt Ltd is a digital marketing and web development company in Kochi, Kerala, India (CIN U62011KL2026PTC107185). It serves businesses across Kerala (Kochi, Kozhikode/Calicut, Thiruvananthapuram/Trivandrum) and the UAE/GCC. Services: social media marketing and Meta Ads (Facebook & Instagram), Google Ads, SEO and local Google Maps ranking, websites, e-commerce stores, mobile apps, and branding/UI design. Contact: +91 9048009044, info@helix24.in.
+> Helix24 Solutions Pvt Ltd is a digital marketing and web development company in Kochi, Kerala, India (CIN U62011KL2026PTC107185). It serves businesses across Kerala (Kochi, Kozhikode/Calicut, Thiruvananthapuram/Trivandrum) and the UAE/GCC. Services: social media marketing and Meta Ads (Facebook & Instagram), Google Ads, SEO and local Google Maps ranking, websites, e-commerce stores, mobile apps, custom business software, and branding/UI design. Contact: +91 9048009044, info@helix24.in.
 
 ## Services
 
@@ -9,6 +9,7 @@
 - [Website Development](https://helix24.in/web-development): Fast Next.js websites, web applications and CMS
 - [E-Commerce Development](https://helix24.in/ecommerce-development): Shopify, WooCommerce and headless online stores
 - [Mobile App Development](https://helix24.in/mobile-app-development): iOS, Android and Flutter apps
+- [Custom Software Development](https://helix24.in/custom-software-development): Billing, stock, job tracking and reporting systems for businesses
 - [Branding & Design](https://helix24.in/branding-design): Logo, brand identity, UI/UX and video creatives
 
 ## Locations

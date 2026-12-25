@@ -1,4 +1,5 @@
-import { CheckCircle2 } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { serviceSchema } from '@/lib/seo';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import Faq from '@/components/Faq';
@@ -45,6 +46,12 @@ export default function ServicePage({ c, path }: { c: ServicePageContent; path: 
               {c.highlight.paragraphs?.map((para) => (
                 <p key={para.slice(0, 24)} className="text-sm sm:text-base text-purple-200/80 leading-relaxed">{para}</p>
               ))}
+              {c.highlight.link?.href && (
+                <Link href={c.highlight.link.href} className="inline-flex items-center gap-2 text-sm font-semibold text-purple-300 hover:text-white transition-colors">
+                  <span>{c.highlight.link.label}</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              )}
             </div>
             {!!c.highlight.points?.length && (
               <ul className="space-y-3 text-sm sm:text-base text-purple-100">

@@ -14,6 +14,7 @@ import smmJson from '../../content/services/social-media-marketing.json';
 import webJson from '../../content/services/web-development.json';
 import ecomJson from '../../content/services/ecommerce-development.json';
 import appJson from '../../content/services/mobile-app-development.json';
+import softwareJson from '../../content/services/custom-software-development.json';
 import brandJson from '../../content/services/branding-design.json';
 import kochiJson from '../../content/locations/kochi.json';
 import kozhikodeJson from '../../content/locations/kozhikode.json';
@@ -82,7 +83,7 @@ export type ServicePageContent = {
   hero: { eyebrow: string; title: string; highlight?: string; intro: string; primaryLabel: string; primaryHref: string; secondaryLabel?: string; secondaryHref?: string; whatsappMessage?: string };
   servicesSection: { title: string; intro?: string };
   services: Card[];
-  highlight?: { title: string; paragraphs: string[]; points: string[] };
+  highlight?: { title: string; paragraphs: string[]; points: string[]; link?: LinkItem };
   stepsTitle?: string;
   steps: { title: string; text: string }[];
   related: LinkItem[];
@@ -136,6 +137,7 @@ export const SERVICE_PAGES = {
   'web-development': webJson,
   'ecommerce-development': ecomJson,
   'mobile-app-development': appJson,
+  'custom-software-development': softwareJson,
   'branding-design': brandJson,
 } as Record<string, ServicePageContent>;
 
