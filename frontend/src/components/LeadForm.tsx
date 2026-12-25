@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { trackLead } from '@/lib/analytics';
+import { leadSourceFields } from '@/lib/leadSource';
 import { Send, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 
 export default function LeadForm() {
@@ -33,6 +34,7 @@ export default function LeadForm() {
           'form-name': 'contact-form',
           'bot-field': honeypot?.value ?? '',
           ...formData,
+          ...leadSourceFields(),
         }).toString(),
       });
 

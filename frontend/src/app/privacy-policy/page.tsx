@@ -13,7 +13,7 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      updated="Last Updated: August 27, 2026 | WhatsApp Business Cloud API & Meta Verified Compliant"
+      updated="Last Updated: December 25, 2026 | WhatsApp Business Cloud API & Meta Verified Compliant"
       intro='At Helix24 Solutions ("Helix24", "we", "us", or "our"), accessible from https://helix24.in, one of our main priorities is the privacy and security of our visitors and clients. This Privacy Policy document outlines the types of information collected and recorded by Helix24 Solutions and how we process, store, and protect it, specifically regarding our website interactions, form submissions, and WhatsApp Business API communications.'
       sections={[
         {
@@ -30,7 +30,8 @@ export default function PrivacyPolicyPage() {
           items: [
             'Personal Identifiers: Name, business email address, phone number, and company name provided voluntarily via our contact forms or WhatsApp chat initiating buttons.',
             'WhatsApp Communication Data: When you initiate a conversation via WhatsApp or opt-in to receive updates via the WhatsApp Business API, we store your phone number, message metadata, and conversation history required to service your consultation request.',
-            'Technical & Analytics Data: IP address, browser type, operating system, and referral sources collected anonymously for web performance optimization.',
+            'Technical & Analytics Data: IP address, browser type, operating system, and referral sources, used to understand how people find and use our website.',
+            'Enquiry Source: The ad, campaign, search engine or website that brought you to us, and the first page you opened. Your browser remembers this for up to 90 days. We receive it only if you send us an enquiry form or a WhatsApp message from our website, and we use it to see which of our marketing works. In WhatsApp it appears as a short "Ref" code at the end of your message, which you can delete before sending.',
           ],
         },
         {
