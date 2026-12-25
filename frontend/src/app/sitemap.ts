@@ -11,16 +11,16 @@ const coreRoutes: { path: string; updated: string }[] = [
   { path: '/social-media-marketing', updated: '2026-10-27' },
   { path: '/web-development', updated: '2026-10-27' },
   { path: '/ecommerce-development', updated: '2026-10-27' },
-  { path: '/mobile-app-development', updated: '2026-10-27' },
+  { path: '/mobile-app-development', updated: '2026-12-25' },
   { path: '/branding-design', updated: '2026-10-27' },
-  { path: '/results', updated: '2026-10-27' },
+  { path: '/results', updated: '2026-12-25' },
   { path: '/about', updated: '2026-10-27' },
   { path: '/contact', updated: '2026-10-27' },
   { path: '/calculator', updated: '2026-10-27' },
   { path: '/blog', updated: '2026-10-27' },
-  { path: '/locations/kochi', updated: '2026-10-27' },
+  { path: '/locations/kochi', updated: '2026-12-25' },
   { path: '/locations/kozhikode', updated: '2026-10-27' },
-  { path: '/locations/trivandrum', updated: '2026-10-27' },
+  { path: '/locations/trivandrum', updated: '2026-12-25' },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -34,7 +34,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(post.updatedDate || post.publishedDate),
   }));
 
-  const projects = PROJECTS.items.filter((p) => p.page).map((p) => ({ url: `${SITE_URL}/results/${p.id}` }));
+  const projects = PROJECTS.items.filter((p) => p.page).map((p) => ({
+    url: `${SITE_URL}/results/${p.id}`,
+    ...(p.page?.updated && { lastModified: new Date(p.page.updated) }),
+  }));
 
   return [...pages, ...projects, ...blogPosts];
 }

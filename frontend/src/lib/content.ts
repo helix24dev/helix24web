@@ -53,6 +53,8 @@ export type Project = {
   page?: ProjectPage;
 };
 export type ProjectPage = {
+  /** Date the text last changed (YYYY-MM-DD), used in the sitemap */
+  updated?: string;
   seo: Seo;
   heading: string;
   highlight?: string;

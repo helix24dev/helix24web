@@ -150,7 +150,7 @@ const config = {
               { name: 'featured', label: 'Show on homepage', widget: 'boolean', required: false, default: false, hint: 'The first three ticked case studies appear on the homepage.' },
               opt(strings('results', 'Confirmed results', { hint: 'Only results the client has confirmed.' })),
               opt(obj('page', 'Full project page (optional)', [
-                seo, str('heading', 'Heading'), opt(str('highlight', 'Coloured end of the heading')), text('intro', 'Intro'),
+                opt(date('updated', 'Last updated')), seo, str('heading', 'Heading'), opt(str('highlight', 'Coloured end of the heading')), text('intro', 'Intro'),
                 list('facts', 'Project facts', [str('label', 'Label'), str('value', 'Value')], { summary: '{{fields.label}}', collapsed: true }),
                 str('situationTitle', 'Situation heading'), paragraphs('situation', 'Situation paragraphs'),
                 str('builtTitle', 'What we built heading'), list('built', 'What we built', card(), { summary: '{{fields.title}}', collapsed: true }),
