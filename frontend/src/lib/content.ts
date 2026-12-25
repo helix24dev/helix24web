@@ -49,6 +49,24 @@ export type Project = {
   journey: string[];
   featured?: boolean;
   results?: string[];
+  /** Optional full page at /results/<id>; the card links to it */
+  page?: ProjectPage;
+};
+export type ProjectPage = {
+  seo: Seo;
+  heading: string;
+  highlight?: string;
+  intro: string;
+  facts: { label: string; value: string }[];
+  situationTitle: string;
+  situation: string[];
+  builtTitle: string;
+  built: Card[];
+  workTitle: string;
+  work: string[];
+  ctaTitle: string;
+  ctaText: string;
+  whatsappMessage: string;
 };
 export type ProjectsContent = { seo: Seo; title: string; highlight: string; intro: string; items: Project[] };
 

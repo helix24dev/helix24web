@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { getAllBlogPosts } from '@/lib/blog';
 import { SITE_URL } from '@/lib/seo';
+import { PROJECTS } from '@/lib/content';
 
 // lastModified is the date the page's content last changed. Update a route's date when you edit that page:
 // stamping every URL with the build time tells Google nothing and teaches it to ignore lastmod.
@@ -33,5 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(post.updatedDate || post.publishedDate),
   }));
 
-  return [...pages, ...blogPosts];
+  const projects = PROJECTS.items.filter((p) => p.page).map((p) => ({ url: `${SITE_URL}/results/${p.id}` }));
+
+  return [...pages, ...projects, ...blogPosts];
 }

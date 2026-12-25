@@ -24,7 +24,7 @@ export default function ResultsPage() {
           </p>
         </section>
 
-        <ProjectFilter projects={PROJECTS.items} />
+        <ProjectFilter projects={PROJECTS.items.map(({ page, ...p }) => ({ ...p, hasPage: !!page }))} />
 
         <section className="glass-panel p-8 sm:p-12 text-center space-y-5 border border-purple-500/20">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-heading">Have a similar project?</h2>

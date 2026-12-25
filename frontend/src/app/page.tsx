@@ -107,7 +107,7 @@ export default function HomePage() {
           {selectedWorks.map((work) => (
             <Link
               key={work.id}
-              href="/results"
+              href={work.page ? `/results/${work.id}` : '/results'}
               className="glass-panel p-7 flex flex-col gap-5 border border-slate-200 hover:border-purple-300 transition-all group bg-white"
             >
               <div className="flex items-center justify-between">

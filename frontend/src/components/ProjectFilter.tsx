@@ -1,6 +1,8 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
 import FeatureIcon from '@/components/FeatureIcon';
 import CaseJourney from '@/components/CaseJourney';
 import type { Project } from '@/lib/content';
@@ -13,7 +15,7 @@ const filters: { id: 'all' | Project['category']; label: string }[] = [
   { id: 'realestate', label: 'Real estate' },
 ];
 
-export default function ProjectFilter({ projects }: { projects: Project[] }) {
+export default function ProjectFilter({ projects }: { projects: (Omit<Project, 'page'> & { hasPage?: boolean })[] }) {
   const [active, setActive] = useState<(typeof filters)[number]['id']>('all');
   const shown = active === 'all' ? projects : projects.filter((p) => p.category === active);
 
@@ -55,6 +57,13 @@ export default function ProjectFilter({ projects }: { projects: Project[] }) {
                 <ul className="pt-4 border-t border-slate-100 space-y-1 text-sm text-white">
                   {p.results.map((r) => <li key={r}>{r}</li>)}
                 </ul>
+              )}
+
+              {p.hasPage && (
+                <Link href={`/results/${p.id}`} className="inline-flex items-center gap-2 text-sm font-semibold text-purple-300 hover:text-white">
+                  <span>Read about this project<span className="sr-only">: {p.title}</span></span>
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
               )}
             </article>
           ))}

@@ -5,8 +5,108 @@
   },
   "title": "Our",
   "highlight": "Work",
-  "intro": "Real problems from businesses like yours, and how their customers now find them and get in touch. Client names are kept private.",
+  "intro": "Real problems from businesses like yours, and what we did about them. We name a client only with their permission.",
   "items": [
+    {
+      "id": "york-optics",
+      "category": "retail",
+      "icon": "3d-convenience-store",
+      "sector": "Five optical shops and a lens lab",
+      "region": "Kuwait",
+      "title": "York Optics: one system for five shops and their lab",
+      "problem": "York Optics needed software that matched how their shops and lab work, and that belonged to them.",
+      "journey": [
+        "Eye test",
+        "Sale and job card",
+        "Lab and quality check",
+        "WhatsApp when ready"
+      ],
+      "featured": false,
+      "page": {
+        "seo": {
+          "title": "York Optics Kuwait: Custom Shop Software | Helix24",
+          "description": "How Helix24 is building one system for York Optics in Kuwait: eye tests, Arabic invoices, workshop job cards and stock for five shops and a central lab."
+        },
+        "heading": "One system for five optical shops",
+        "highlight": "and their lens lab",
+        "intro": "York Optics runs five shops in Kuwait and a central lab that makes the glasses. We are building the software that connects them.",
+        "facts": [
+          {
+            "label": "Client",
+            "value": "York Optics, Kuwait"
+          },
+          {
+            "label": "What we are building",
+            "value": "Custom business software"
+          },
+          {
+            "label": "Started",
+            "value": "September 2026"
+          },
+          {
+            "label": "Status",
+            "value": "In progress"
+          }
+        ],
+        "situationTitle": "The situation",
+        "situation": [
+          "York Optics was using general optical software, rented and shared with many other shops. It did not always match the way their team works, and they had no say when a feature was dropped.",
+          "They wanted a system built around their own shops, forms and workshop, and one that belongs to them."
+        ],
+        "builtTitle": "What we have built so far",
+        "built": [
+          {
+            "icons": [
+              "3d-page-facing-up"
+            ],
+            "title": "Customer files",
+            "text": "Eye tests, prescriptions, purchases and repairs in one file, which any of the five shops can open."
+          },
+          {
+            "icons": [
+              "3d-credit-card"
+            ],
+            "title": "Sales",
+            "text": "Invoices in Arabic, part payments, returns and exchanges."
+          },
+          {
+            "icons": [
+              "3d-gear"
+            ],
+            "title": "Workshop",
+            "text": "A job card follows each pair of glasses from the sale to the lab. It must pass a quality check before it can be marked ready."
+          },
+          {
+            "icons": [
+              "3d-package"
+            ],
+            "title": "Stock",
+            "text": "Every shop and the lab has its own stock, and each movement between them is recorded."
+          },
+          {
+            "icons": [
+              "3d-bar-chart"
+            ],
+            "title": "Money",
+            "text": "Daily cash counts, expenses, and profit and loss for each shop."
+          },
+          {
+            "icons": [
+              "logo-whatsapp"
+            ],
+            "title": "Messages",
+            "text": "Staff can open a ready-written WhatsApp message to say the glasses are ready, in Arabic or English."
+          }
+        ],
+        "workTitle": "How we work with York",
+        "work": [
+          "We started with York's own paper forms, job cards and invoices, and turned them into screens. Since then we have kept adjusting the system to their requests, and each change is tried on a separate test copy first."
+        ],
+        "ctaTitle": "Is your software getting in the way?",
+        "ctaText": "Tell us how your business runs today and what slows your team down. We will tell you whether custom software is worth it.",
+        "whatsappMessage": "Hi Helix24, I read about your York Optics project and would like to talk about software for my business."
+      }
+    },
     {
       "id": "retail-group",
       "category": "retail",
