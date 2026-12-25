@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { trackLead } from '@/lib/analytics';
 import { leadSourceFields } from '@/lib/leadSource';
+import { enquiryServices } from '@/lib/enquiryServices';
 import { Send, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 
 export default function LeadForm() {
@@ -10,7 +11,7 @@ export default function LeadForm() {
     name: '',
     email: '',
     phone: '',
-    service: 'meta-ads',
+    service: '',
     message: '',
     location: 'Kerala',
   });
@@ -43,7 +44,7 @@ export default function LeadForm() {
       trackLead('form', { service: formData.service });
       setStatus('success');
       setResponseMsg(`Thank you, ${formData.name}! We have received your enquiry and will get back to you within 24 hours.`);
-      setFormData({ name: '', email: '', phone: '', service: 'meta-ads', message: '', location: 'Kerala' });
+      setFormData({ name: '', email: '', phone: '', service: '', message: '', location: 'Kerala' });
     } catch {
       setStatus('error');
       setResponseMsg('We could not send your inquiry. Please try again, or message us on WhatsApp at +91 9048009044.');
@@ -99,19 +100,17 @@ export default function LeadForm() {
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-purple-200 mb-1.5">Requested Service</label>
+        <label className="block text-xs font-semibold text-purple-200 mb-1.5">Requested Service *</label>
         <select
+          required
           value={formData.service}
           onChange={(e) => setFormData({ ...formData, service: e.target.value })}
           className="w-full py-2.5 px-3.5 rounded-xl bg-purple-950/80 border border-purple-500/30 text-white text-xs focus:outline-none focus:border-purple-400"
         >
-          <option value="meta-ads">Meta Ads & Lead Funnels (Facebook & Instagram)</option>
-          <option value="social-media">Social Media Management (SMM)</option>
-          <option value="google-ads">Google Ads PPC & Search Campaigns</option>
-          <option value="local-seo">Local SEO & Google Maps Ranking</option>
-          <option value="web-dev">Custom Website Development (Next.js)</option>
-          <option value="ecommerce">Shopify / WooCommerce Online Store</option>
-          <option value="branding">Branding & UI/UX Design</option>
+          <option value="" disabled>Choose a service</option>
+          {enquiryServices.map((s) => (
+            <option key={s.value} value={s.value}>{s.label}</option>
+          ))}
         </select>
       </div>
 
