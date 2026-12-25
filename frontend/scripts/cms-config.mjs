@@ -75,6 +75,10 @@ const locationFields = [
   text('whatsappMessage', 'WhatsApp button message'),
   str('marketTitle', 'Local market heading'), paragraphs('market', 'Local market paragraphs'),
   list('services', 'Service cards', card(), { summary: '{{fields.title}}', collapsed: true }),
+  opt(obj('guide', 'Advice box with checklist (optional)', [opt(str('title', 'Heading')), opt(paragraphs('paragraphs', 'Paragraphs')), opt(strings('points', 'Checklist'))], { collapsed: true })),
+  opt(str('stepsTitle', 'Process heading')),
+  opt(list('steps', 'Process steps', [str('title', 'Step'), text('text', 'Text')], { summary: '{{fields.title}}', collapsed: true })),
+  opt(list('related', 'Related links', [str('label', 'Text'), link()], { summary: '{{fields.label}}', collapsed: true })),
   strings('areas', 'Neighbourhoods and towns served'),
   faqs(),
 ];

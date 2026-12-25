@@ -1,9 +1,9 @@
-import { MapPin, Clock, Phone } from 'lucide-react';
+import { CheckCircle2, MapPin, Clock, Phone } from 'lucide-react';
 import { serviceSchema } from '@/lib/seo';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import Faq from '@/components/Faq';
 import LeadForm from '@/components/LeadForm';
-import { PageHero, SectionHeading, CardGrid, RelatedLinks, ContactBlock } from '@/components/ServiceSections';
+import { PageHero, SectionHeading, CardGrid, Steps, RelatedLinks, ContactBlock } from '@/components/ServiceSections';
 import { SETTINGS, phoneHref, type LocationContent } from '@/lib/content';
 
 // Service-area page: Helix24's only office is the registered office in Kochi (see organizationSchema),
@@ -44,6 +44,29 @@ export default function LocationPage({ c }: { c: LocationContent }) {
           <CardGrid items={c.services} />
         </section>
 
+        {c.guide?.title && (
+          <section aria-labelledby="loc-guide" className="glass-panel p-8 sm:p-12 border border-purple-500/20 grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <div className="space-y-4">
+              <h2 id="loc-guide" className="text-2xl sm:text-3xl font-extrabold text-white font-heading">{c.guide.title}</h2>
+              {c.guide.paragraphs?.map((para) => (
+                <p key={para.slice(0, 24)} className="text-sm sm:text-base text-purple-200/80 leading-relaxed">{para}</p>
+              ))}
+            </div>
+            {!!c.guide.points?.length && (
+              <ul className="space-y-3 text-sm sm:text-base text-purple-100">
+                {c.guide.points.map((point) => (
+                  <li key={point} className="flex items-start gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        )}
+
+        {!!c.steps?.length && <Steps id="loc-process" title={c.stepsTitle || 'How we work'} steps={c.steps} />}
+
         <section aria-labelledby="loc-areas" className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="glass-panel p-8 border border-purple-500/20 space-y-4">
             <h2 id="loc-areas" className="text-xl sm:text-2xl font-extrabold text-white font-heading">Areas we serve</h2>
@@ -71,7 +94,7 @@ export default function LocationPage({ c }: { c: LocationContent }) {
 
         <RelatedLinks
           id="loc-related"
-          links={[
+          links={c.related?.length ? c.related : [
             { href: '/digital-marketing-seo', label: 'Digital marketing & SEO' },
             { href: '/social-media-marketing', label: 'Social media marketing' },
             { href: '/web-development', label: 'Website development' },

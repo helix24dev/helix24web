@@ -85,6 +85,10 @@ export type LocationContent = {
   marketTitle: string;
   market: string[];
   services: Card[];
+  guide?: ServicePageContent['highlight'];
+  stepsTitle?: string;
+  steps?: ServicePageContent['steps'];
+  related?: LinkItem[];
   areas: string[];
   faqs: FaqItem[];
 };

@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Digital Marketing Agency in Kochi, Ernakulam | Helix24",
-    "description": "Meta Ads, Google Ads, local SEO and web development for businesses in Kochi, Kakkanad, Infopark and across Ernakulam, from a team in Kochi."
+    "description": "Helix24 is a digital marketing agency in Kakkanad, Kochi. Google Ads, Instagram ads, local SEO and websites for businesses across Ernakulam."
   },
   "slug": "kochi",
   "city": "Kochi",
@@ -14,12 +14,13 @@
   "eyebrow": "Kochi · Kakkanad · Ernakulam",
   "title": "Digital Marketing Agency in",
   "highlight": "Kochi",
-  "intro": "Our registered office is in Kochi. We help local businesses get found on Google, run ads on Instagram and Facebook, and get more calls and WhatsApp enquiries.",
+  "intro": "Helix24 is a digital marketing agency in Kakkanad. We help businesses across Kochi and Ernakulam get found on Google, advertise on Instagram and Facebook, and turn that attention into calls and WhatsApp enquiries.",
   "whatsappMessage": "Hi Helix24, I am looking for digital marketing services in Kochi.",
-  "marketTitle": "Marketing in a competitive city",
+  "marketTitle": "How people in Kochi choose a business",
   "market": [
-    "Kochi has more businesses competing for the same searches than anywhere else in Kerala, from clinics and builders in Kakkanad to shops and restaurants around MG Road and Edappally. Showing up in the Google Maps results for your area, and having reviews that back you up, often decides who gets the call.",
-    "Many Kochi businesses also sell to Malayalis working in the Gulf, especially in real estate and education. Campaigns can target Kochi and GCC audiences separately, with their own budgets and messages."
+    "Search for a clinic in Edappally or an interior designer in Kakkanad and Google shows a map with a few names on it. Most people check the reviews, look at a photo or two and call. If your business is missing from that map, or has old photos and the wrong hours, the call goes to someone else.",
+    "What works also changes with the business. A dentist needs patients who live nearby. A builder may be selling to a family in Dubai who will visit once, on leave. A software company at Infopark may not have a single customer in Kochi. So we start by asking who you want to reach and where they are, then choose the channels.",
+    "If you sell to Malayalis in the Gulf, we run those campaigns separately from the Kochi ones, with their own budget, timing and message."
   ],
   "services": [
     {
@@ -27,54 +28,184 @@
         "logo-googleMaps"
       ],
       "title": "Local SEO & Google Maps",
-      "text": "A complete Google Business Profile and local listings so you appear for searches in your part of Kochi."
+      "text": "For businesses that want nearby customers. We work on what Google looks at when someone searches for your service \"near me\".",
+      "points": [
+        "Google Business Profile setup and clean-up",
+        "Matching details on directories",
+        "A simple way to ask real customers for reviews"
+      ]
     },
     {
       "icons": [
         "logo-googleAds"
       ],
       "title": "Google Ads",
-      "text": "Search ads for people in Kochi already looking for your service, with tracked calls and forms."
+      "text": "Search ads for people in Kochi who are already looking for what you sell, so you can get enquiries while SEO builds up.",
+      "points": [
+        "Targeting by area, from Aluva to Tripunithura",
+        "Irrelevant searches blocked",
+        "Calls and forms tracked"
+      ]
     },
     {
       "icons": [
         "logo-meta"
       ],
       "title": "Instagram & Facebook Ads",
-      "text": "Meta campaigns targeted by area and interest, with leads sent straight to WhatsApp."
+      "text": "Ads that reach people before they start searching. Good for homes, food, fashion, courses and events.",
+      "points": [
+        "Leads sent straight to WhatsApp",
+        "Separate campaigns for Kochi and the Gulf",
+        "Different images and videos tested"
+      ]
+    },
+    {
+      "icons": [
+        "logo-google"
+      ],
+      "title": "SEO",
+      "text": "Pages that answer what your customers type into Google, on a website Google can read without trouble.",
+      "points": [
+        "Technical fixes",
+        "Service and area pages",
+        "Monthly ranking report"
+      ]
+    },
+    {
+      "icons": [
+        "logo-instagram"
+      ],
+      "title": "Social Media & Reels",
+      "text": "Regular posts and short videos for your Instagram and Facebook pages, planned around your offers and seasons.",
+      "points": [
+        "Monthly content calendar",
+        "Reels scripted and edited",
+        "Replies to comments and messages"
+      ]
     },
     {
       "icons": [
         "3d-laptop"
       ],
-      "title": "Websites",
-      "text": "Fast, mobile-first websites and landing pages built to convert local visitors."
+      "title": "Websites & Landing Pages",
+      "text": "Fast websites that are easy to use on a phone, with call and WhatsApp buttons where people expect them.",
+      "points": [
+        "Business sites, online stores and web apps",
+        "Landing pages for your ads",
+        "Code and domain in your name"
+      ]
     }
   ],
   "areas": [
     "Kakkanad",
     "Infopark",
+    "Thrikkakara",
     "Edappally",
-    "MG Road",
+    "Palarivattom",
     "Kaloor",
+    "MG Road",
+    "Kadavanthra",
+    "Panampilly Nagar",
     "Vyttila",
     "Fort Kochi",
-    "Aluva",
     "Tripunithura",
-    "Ernakulam North"
+    "Kalamassery",
+    "Aluva",
+    "Angamaly",
+    "Perumbavoor"
   ],
   "faqs": [
     {
-      "q": "How do you work with Kochi businesses?",
-      "a": "Our team works from Kochi. Planning, approvals and updates happen on WhatsApp, phone and video calls, with a monthly report on results."
+      "q": "How much does digital marketing cost in Kochi?",
+      "a": "It depends on which services you need, how much content has to be made and how competitive your field is. There are two separate costs: our fee, which we agree in writing before starting, and your ad budget, which you pay directly to Google or Meta. Tell us your goal and we will suggest a sensible starting point."
+    },
+    {
+      "q": "Where is Helix24 in Kochi?",
+      "a": "Our office is in Kakkanad, in the Kollamkudimugal and Athani area. We are open Monday to Saturday, 9:30 AM to 7:00 PM. Call or WhatsApp us first and we will fix a time, or we can talk on a video call."
+    },
+    {
+      "q": "How do I get my business to show up for \"near me\" searches?",
+      "a": "Google looks at how well your listing matches the search, how close you are to the person searching, and how well known and well reviewed you are. You cannot change the distance. You can choose the right category, fill in every section of your Google Business Profile, keep your details the same everywhere and ask real customers for reviews."
+    },
+    {
+      "q": "Should I start with SEO or Google Ads?",
+      "a": "If you need enquiries soon, start with Google Ads. If you can wait, SEO and your Google listing can cost less per enquiry over time, but competitive searches usually take three to six months. Many businesses start with a small ad budget and work on SEO alongside it."
     },
     {
       "q": "Which types of Kochi businesses do you work with?",
-      "a": "Service businesses such as clinics, builders, education providers and professional firms, as well as retailers and restaurants that want more local customers."
+      "a": "Clinics, builders, education providers, professional firms, shops and restaurants, as well as companies that sell online or to customers in the Gulf."
     },
     {
-      "q": "How do I rank higher on Google Maps in Kochi?",
-      "a": "Complete every section of your Google Business Profile, choose the right categories, post regularly, keep your name, address and phone identical everywhere online, and ask happy customers for reviews. We can handle this for you."
+      "q": "Will my ad accounts and website belong to me?",
+      "a": "Yes. Ad accounts, analytics, domain and website code are set up in your name. If you stop working with us, you keep all of it."
+    }
+  ],
+  "guide": {
+    "title": "How to choose a digital marketing agency in Kochi",
+    "paragraphs": [
+      "Kochi has plenty of agencies, and most of them offer the same list of services. The useful differences show up when you ask how they work.",
+      "Put these questions to every agency you speak to, including us. If an answer is vague, ask to see it in writing before you pay."
+    ],
+    "points": [
+      "Will the ad accounts, website and domain be in my name?",
+      "Is the ad budget separate from your fee?",
+      "How will you count calls and WhatsApp enquiries?",
+      "Who will do the work, and can I talk to them directly?",
+      "What happens to everything if I leave?",
+      "Do you promise a number one ranking? Nobody can guarantee that, so be careful with anyone who does."
+    ]
+  },
+  "stepsTitle": "How we start with a Kochi business",
+  "steps": [
+    {
+      "title": "Free review",
+      "text": "We look at your website, Google listing, ads and the businesses that show up above you."
+    },
+    {
+      "title": "Written plan",
+      "text": "You get a short plan with what to do first, what it costs and what can wait."
+    },
+    {
+      "title": "Set up",
+      "text": "We set up tracking and fix the basics before any money goes into ads."
+    },
+    {
+      "title": "Run and report",
+      "text": "Every month you see how many enquiries came in, what each one cost and what we will change."
+    }
+  ],
+  "related": [
+    {
+      "label": "Digital marketing & SEO",
+      "href": "/digital-marketing-seo"
+    },
+    {
+      "label": "Social media marketing",
+      "href": "/social-media-marketing"
+    },
+    {
+      "label": "Website development",
+      "href": "/web-development"
+    },
+    {
+      "label": "Our work",
+      "href": "/results"
+    },
+    {
+      "label": "How to rank on Google Maps",
+      "href": "/blog/local-seo-kochi-kozhikode-google-maps"
+    },
+    {
+      "label": "Meta Ads guide for Kochi",
+      "href": "/blog/meta-ads-agency-kochi-kerala-guide"
+    },
+    {
+      "label": "Google Ads or Meta Ads?",
+      "href": "/blog/google-ads-vs-meta-ads-kerala"
+    },
+    {
+      "label": "What social media marketing costs",
+      "href": "/blog/social-media-marketing-cost-kerala"
     }
   ]
 }
