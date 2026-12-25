@@ -110,7 +110,7 @@ export function leadSourceFields(): Record<string, string> {
     first_source: stored?.first.source ?? 'Direct or unknown',
     landing_page: latest?.landingPage ?? '',
     form_page: window.location.pathname,
-    referrer: latest?.referrer ?? '',
+    referring_site: latest?.referrer ?? '', // not "referrer": Netlify overwrites that name with its own value
   };
   for (const name of PARAMS) fields[name] = latest?.params[name] ?? '';
   return fields;
