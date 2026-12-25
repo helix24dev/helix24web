@@ -13,6 +13,8 @@ export type Settings = {
   cin: string;
   googleBusinessProfile: string;
   social: { linkedin: string; instagram: string; facebook: string };
+  /** Google Analytics 4 ID (G-…); empty turns GA4 off */
+  ga4MeasurementId?: string;
   servingLine: string;
   footerText: string;
 };

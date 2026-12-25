@@ -231,6 +231,7 @@ const config = {
           opt(str('cin', 'CIN', { hint: 'Company registration number. Leave empty to hide it.' })),
           str('googleBusinessProfile', 'Google Business Profile link'),
           obj('social', 'Social profiles', [str('linkedin', 'LinkedIn'), str('instagram', 'Instagram'), str('facebook', 'Facebook')]),
+          opt(str('ga4MeasurementId', 'Google Analytics ID', { default: '', pattern: ['^(G-[A-Z0-9]+)?$', 'Looks like G-XXXXXXXXXX'], hint: 'GA4 Measurement ID. Leave empty to turn Google Analytics off. Do not also add it in Tag Manager.' })),
           str('servingLine', 'Areas line in the footer'),
           text('footerText', 'Footer description'),
         ],
