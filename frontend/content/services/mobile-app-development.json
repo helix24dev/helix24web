@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Mobile App Development Company in Kochi, Kerala | Helix24",
-    "description": "iOS, Android and Flutter app development by Helix24 in Kochi, with native performance, push notifications and App Store and Play Store launch support."
+    "description": "Helix24 builds iPhone and Android apps in Flutter and React Native for businesses in Kochi and across Kerala, from design to App Store and Play Store launch."
   },
   "breadcrumb": "Mobile App Development",
   "schema": {
@@ -15,9 +15,9 @@
   },
   "hero": {
     "eyebrow": "iOS · Android · Flutter · React Native",
-    "title": "Mobile App Development in",
+    "title": "Mobile App Development Company in",
     "highlight": "Kochi, Kerala",
-    "intro": "Helix24 designs and builds mobile apps for businesses in Kerala and the GCC, from booking and delivery apps to customer loyalty and shopping apps.",
+    "intro": "We design and build iPhone and Android apps for businesses in Kochi, across Kerala and in the GCC, from booking and delivery apps to customer loyalty and shopping apps.",
     "primaryLabel": "Discuss Your App Idea",
     "primaryHref": "/contact",
     "whatsappMessage": "Hi Helix24, I would like to discuss a mobile app."
@@ -120,6 +120,14 @@
   ],
   "faqs": [
     {
+      "q": "How much does it cost to build a mobile app in Kerala?",
+      "a": "It depends on the features, the number of user types and the admin panel behind the app. A booking app for one clinic costs far less than a delivery app with customers, drivers and live tracking. Send us your feature list and we will reply with questions, then a written scope and price."
+    },
+    {
+      "q": "Do I need an app, or is a website enough?",
+      "a": "If customers will use it often, for example to reorder, book or collect points, an app can be worth it. If most people will visit once or twice, a fast mobile website costs less and is easier to find on Google. We will tell you if we think a website is the better choice."
+    },
+    {
       "q": "How long does it take to build a mobile app?",
       "a": "A simple app usually takes 6 to 10 weeks. Apps with payments, real-time tracking or complex admin panels take longer. We give you a timeline after scoping."
     },
@@ -130,6 +138,24 @@
     {
       "q": "Do you publish the app to the App Store and Play Store?",
       "a": "Yes. We prepare the listings and handle the submission. The developer accounts are created in your business name so you own the apps."
+    },
+    {
+      "q": "Do you build apps for businesses outside Kochi?",
+      "a": "Yes. Our team works from Kochi with clients across Kerala, including Calicut and Trivandrum, and in the GCC. Reviews happen on video calls, and you get test builds to install on your own phone."
     }
-  ]
+  ],
+  "highlight": {
+    "title": "What decides the cost of an app",
+    "paragraphs": [
+      "Two apps that look alike on the phone can cost very different amounts to build. Most of the difference is in what happens behind the screens: payments, live tracking, and the admin panel your staff will use every day.",
+      "If your budget is limited, start with the one job customers need most, such as booking a slot or repeating an order. Launch that, see how people use it, then add the rest."
+    ],
+    "points": [
+      "How many types of user there are, such as customer, driver and shop staff",
+      "Online payments, live location or chat",
+      "Links to billing or stock software you already use",
+      "How much your team needs to manage from the admin panel",
+      "App store accounts: Apple charges every year, Google charges once"
+    ]
+  }
 }

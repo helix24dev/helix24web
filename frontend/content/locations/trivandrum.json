@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Digital Marketing Agency in Trivandrum | Helix24",
-    "description": "B2B lead generation, Google Ads, SEO and web applications for Technopark companies and businesses across Trivandrum (Thiruvananthapuram)."
+    "title": "Digital Marketing & Advertising Agency in Trivandrum | Helix24",
+    "description": "Google, Instagram and Facebook advertising, SEO, branding and websites for Technopark companies, colleges and clinics in Trivandrum (Thiruvananthapuram)."
   },
   "slug": "trivandrum",
   "city": "Trivandrum",
@@ -11,22 +11,38 @@
     "Technopark"
   ],
   "eyebrow": "Trivandrum · Technopark · Thiruvananthapuram",
-  "title": "Digital Marketing Agency in",
+  "title": "Digital Marketing & Advertising Agency in",
   "highlight": "Trivandrum",
-  "intro": "We help Trivandrum businesses, from Technopark companies to schools, clinics and local services, generate leads through Google, social media and better websites.",
+  "intro": "We plan and run online advertising for Trivandrum businesses, from Technopark companies to schools, clinics and local services, and build the websites and branding that go with it.",
   "whatsappMessage": "Hi Helix24, I am looking for digital marketing services in Trivandrum.",
   "marketTitle": "Marketing for B2B and institutions",
   "market": [
     "Trivandrum has many technology companies around Technopark and Kazhakoottam, along with government-linked organisations, colleges and hospitals. For many of them, the goal is fewer but better leads: a demo request, an admission enquiry or a consultation booking.",
-    "That usually means search ads and SEO aimed at specific services, clear landing pages, and tracking that shows which campaigns bring qualified enquiries rather than just traffic."
+    "That usually means search ads and SEO aimed at specific services, clear landing pages, and tracking that shows which campaigns bring qualified enquiries rather than just traffic.",
+    "The ad is only part of the work. Someone who clicks should land on a page about exactly what the ad promised, with a simple way to call, message or book. We handle the ad, the design and the page together, so all three say the same thing."
   ],
   "services": [
     {
       "icons": [
-        "logo-googleAds"
+        "logo-googleAds",
+        "logo-meta"
+      ],
+      "title": "Online Advertising",
+      "text": "Ads on Google, Instagram and Facebook, aimed at Trivandrum or wider, with calls, forms and WhatsApp enquiries tracked."
+    },
+    {
+      "icons": [
+        "3d-briefcase"
       ],
       "title": "B2B Lead Generation",
       "text": "Google Ads and landing pages for IT and professional services, with lead tracking."
+    },
+    {
+      "icons": [
+        "logo-figma"
+      ],
+      "title": "Branding & Ad Design",
+      "text": "Logos, brand guidelines, brochures and ad creatives for new companies and for older brands that need a refresh."
     },
     {
       "icons": [
@@ -63,8 +79,16 @@
   ],
   "faqs": [
     {
+      "q": "What kind of advertising do you handle?",
+      "a": "Online advertising: Google Search ads, Instagram and Facebook ads, and short video ads. We also design the creatives and the landing pages. Your ad budget is paid directly to Google or Meta, separately from our fee."
+    },
+    {
       "q": "Do you work with Technopark companies?",
       "a": "Yes. We build websites and run lead generation campaigns for IT and technology companies, including campaigns aimed at clients outside India."
+    },
+    {
+      "q": "Do you do branding for Technopark startups?",
+      "a": "Yes. We design logos, brand guidelines, website and app screens, brochures and business cards. A logo and brand identity usually takes 2 to 3 weeks, including your feedback."
     },
     {
       "q": "Can you run admission campaigns for a college or school in Trivandrum?",
