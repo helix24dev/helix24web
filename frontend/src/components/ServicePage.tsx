@@ -39,6 +39,45 @@ export default function ServicePage({ c, path }: { c: ServicePageContent; path: 
           <CardGrid items={c.services} />
         </section>
 
+        {!!c.showcase?.items?.length && (
+          <section aria-labelledby={`${id}-showcase-title`} className="space-y-10">
+            <div id={`${id}-showcase`} className="scroll-mt-28">
+              <SectionHeading id={`${id}-showcase-title`} title={c.showcase.title} intro={c.showcase.intro} />
+            </div>
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              {c.showcase.items.map((item) => (
+                <article key={item.title} className="glass-panel p-7 sm:p-9 border border-purple-500/20 flex flex-col gap-5">
+                  <div className="space-y-3">
+                    {item.label && <p className="text-xs font-mono font-bold text-purple-300">{item.label}</p>}
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white font-heading">{item.title}</h3>
+                    <p className="text-sm sm:text-base text-purple-200 leading-relaxed">{item.text}</p>
+                  </div>
+                  <ul className="space-y-3 text-sm sm:text-base text-purple-100">
+                    {item.points.map((point) => (
+                      <li key={point} className="flex items-start gap-3">
+                        <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  {item.gain && (
+                    <div className="mt-auto pt-5 border-t border-purple-500/20 space-y-1">
+                      {item.gainTitle && <p className="text-sm font-bold text-white">{item.gainTitle}</p>}
+                      <p className="text-sm sm:text-base text-purple-200 leading-relaxed">{item.gain}</p>
+                    </div>
+                  )}
+                </article>
+              ))}
+            </div>
+            {c.showcase.link?.href && (
+              <Link href={c.showcase.link.href} className="inline-flex items-center gap-2 text-sm font-semibold text-purple-300 hover:text-white transition-colors">
+                <span>{c.showcase.link.label}</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            )}
+          </section>
+        )}
+
         {c.highlight?.title && (
           <section aria-labelledby={`${id}-highlight`} className="glass-panel p-8 sm:p-12 border border-purple-500/20 grid grid-cols-1 lg:grid-cols-2 gap-10">
             <div className="space-y-4">

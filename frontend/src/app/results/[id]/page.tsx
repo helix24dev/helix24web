@@ -95,7 +95,7 @@ export default function ProjectPage({ params }: Props) {
           title="Related"
           links={[
             { href: '/web-development', label: 'Websites and web apps' },
-            { href: '/custom-software-development', label: 'Custom software' },
+            { href: '/custom-software-development', label: 'Custom ERP & software' },
             { href: '/results', label: 'All our work' },
             { href: '/about', label: 'About Helix24' },
           ]}

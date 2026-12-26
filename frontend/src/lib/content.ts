@@ -83,6 +83,8 @@ export type ServicePageContent = {
   hero: { eyebrow: string; title: string; highlight?: string; intro: string; primaryLabel: string; primaryHref: string; secondaryLabel?: string; secondaryHref?: string; whatsappMessage?: string };
   servicesSection: { title: string; intro?: string };
   services: Card[];
+  /** Work we can show without naming the client */
+  showcase?: { title: string; intro?: string; items: { label?: string; title: string; text: string; points: string[]; gainTitle?: string; gain?: string }[]; link?: LinkItem };
   highlight?: { title: string; paragraphs: string[]; points: string[]; link?: LinkItem };
   stepsTitle?: string;
   steps: { title: string; text: string }[];

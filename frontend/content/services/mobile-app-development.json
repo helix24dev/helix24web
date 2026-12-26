@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Mobile App Development Company in Kochi, Kerala | Helix24",
-    "description": "Helix24 builds iPhone and Android apps in Flutter and React Native for businesses in Kochi and across Kerala, from design to App Store and Play Store launch."
+    "description": "Helix24 builds iPhone, Android and web apps for businesses in Kochi and across Kerala: customer apps, staff apps and the admin system behind them."
   },
   "breadcrumb": "Mobile App Development",
   "schema": {
@@ -14,41 +14,17 @@
     ]
   },
   "hero": {
-    "eyebrow": "iOS · Android · Flutter · React Native",
+    "eyebrow": "iPhone · Android · Web apps · Flutter · React Native",
     "title": "Mobile App Development Company in",
     "highlight": "Kochi, Kerala",
-    "intro": "We design and build iPhone and Android apps for businesses in Kochi, across Kerala and in the GCC, from booking and delivery apps to customer loyalty and shopping apps.",
+    "intro": "We design and build apps for businesses in Kochi, across Kerala and in the GCC. Some are for your customers, to book, order or pay. Others are for your staff, to handle stock, jobs and orders without paper.",
     "primaryLabel": "Discuss Your App Idea",
     "primaryHref": "/contact",
     "whatsappMessage": "Hi Helix24, I would like to discuss a mobile app."
   },
   "servicesSection": {
     "title": "What we offer",
-    "intro": "Design, development and launch handled by one team."
-  },
-  "stepsTitle": "How an app project works",
-  "related": [
-    {
-      "label": "Website development",
-      "href": "/web-development"
-    },
-    {
-      "label": "E-commerce websites",
-      "href": "/ecommerce-development"
-    },
-    {
-      "label": "Custom software",
-      "href": "/custom-software-development"
-    },
-    {
-      "label": "Contact our team",
-      "href": "/contact"
-    }
-  ],
-  "faqTitle": "Mobile app FAQs",
-  "contact": {
-    "title": "Tell us about your app",
-    "text": "Share your idea and we will reply within 24 hours with questions and next steps."
+    "intro": "The app, and the system behind it, handled by one team."
   },
   "services": [
     {
@@ -59,6 +35,7 @@
       "text": "One codebase in Flutter or React Native for both platforms, which keeps cost and timelines down without giving up a native feel.",
       "points": [
         "Booking, delivery and shopping apps",
+        "Order updates and reminders as notifications",
         "Camera, location and login features",
         "Works offline where needed"
       ]
@@ -75,14 +52,14 @@
         "logo-firebase"
       ],
       "title": "Backend & Admin Panel",
-      "text": "The server, database and admin dashboard your team needs to manage users, orders and content."
+      "text": "The server, database and admin screens your team needs to manage customers, orders and content."
     },
     {
       "icons": [
-        "3d-bell"
+        "3d-laptop"
       ],
-      "title": "Push Notifications",
-      "text": "Order updates, reminders and offers sent to users through Firebase notifications."
+      "title": "Web Apps for Staff",
+      "text": "Apps that open in the browser on a phone, tablet or computer. There is nothing to install, and everyone gets each update at the same time."
     },
     {
       "icons": [
@@ -100,6 +77,80 @@
       "text": "Bug fixes, OS updates and new features after launch, on a monthly plan or as needed."
     }
   ],
+  "showcase": {
+    "title": "Two web apps from our own work",
+    "intro": "One is built and one is still in progress, with the names left out. They show the part of an app people don't see: what happens when it's busy, or something goes wrong.",
+    "items": [
+      {
+        "label": "In progress · For staff",
+        "title": "Shops and a workshop on one app",
+        "text": "Counter staff, workshop staff and managers use the same app, but each sees the screens for their own job.",
+        "points": [
+          "A sale at the counter creates the job card for the workshop.",
+          "Staff can see which step an order has reached.",
+          "Barcodes are scanned to move and count stock.",
+          "A WhatsApp message with the invoice link is ready for staff to send."
+        ],
+        "gainTitle": "Why it helps",
+        "gain": "Staff can answer a customer from the screen, without calling another branch."
+      },
+      {
+        "label": "Built · For shoppers and shop owners",
+        "title": "Online shops that run from a phone",
+        "text": "Shoppers buy without making an account. Shop owners manage products, orders and refunds from their phone.",
+        "points": [
+          "Sizes, colours, coupons and wishlist for shoppers.",
+          "Online payment or cash on delivery.",
+          "A list of what to do next: call, pack or send.",
+          "Customer list and return requests in the same place."
+        ],
+        "gainTitle": "Why it helps",
+        "gain": "The owner can run the day's orders without sitting at a computer."
+      }
+    ],
+    "link": {
+      "label": "See more about our business software",
+      "href": "/custom-software-development"
+    }
+  },
+  "highlight": {
+    "title": "What decides the cost of an app",
+    "paragraphs": [
+      "Two apps that look alike on the phone can cost very different amounts to build. Most of the difference is in what happens behind the screens: payments, live tracking, and the admin panel your staff will use every day.",
+      "If your budget is limited, start with the one job customers need most, such as booking a slot or repeating an order. Launch that, see how people use it, then add the rest."
+    ],
+    "points": [
+      "How many types of user there are, such as customer, driver and shop staff",
+      "Online payments, live location or chat",
+      "Links to billing or stock software you already use",
+      "How much your team needs to manage from the admin panel",
+      "App store accounts: Apple charges every year, Google charges once"
+    ]
+  },
+  "stepsTitle": "How an app project works",
+  "related": [
+    {
+      "label": "Website development",
+      "href": "/web-development"
+    },
+    {
+      "label": "E-commerce websites",
+      "href": "/ecommerce-development"
+    },
+    {
+      "label": "Custom ERP & software",
+      "href": "/custom-software-development"
+    },
+    {
+      "label": "Contact our team",
+      "href": "/contact"
+    }
+  ],
+  "faqTitle": "Mobile app FAQs",
+  "contact": {
+    "title": "Tell us about your app",
+    "text": "Share your idea and we will reply within 24 hours with questions and next steps."
+  },
   "steps": [
     {
       "title": "Scope",
@@ -136,6 +187,14 @@
       "a": "For most businesses, a cross-platform app in Flutter or React Native is the better value: one codebase covers both iPhone and Android. Fully native apps make sense for very graphics-heavy or hardware-specific features."
     },
     {
+      "q": "What is the difference between a mobile app and a web app?",
+      "a": "A mobile app is installed from the App Store or Play Store. A web app opens in the browser from a link. For staff, a web app is often enough and costs less to look after. A store app is better when customers use it often, or when it needs notifications, offline use or more of the phone's features."
+    },
+    {
+      "q": "Can the app connect to our billing or stock software?",
+      "a": "Often, but it depends on whether that software allows outside connections. We check this before giving you a price. If it can't be connected, we will tell you what the options are."
+    },
+    {
       "q": "Do you publish the app to the App Store and Play Store?",
       "a": "Yes. We prepare the listings and handle the submission. The developer accounts are created in your business name so you own the apps."
     },
@@ -143,19 +202,5 @@
       "q": "Do you build apps for businesses outside Kochi?",
       "a": "Yes. Our team works from Kochi with clients across Kerala, including Calicut and Trivandrum, and in the GCC. Reviews happen on video calls, and you get test builds to install on your own phone."
     }
-  ],
-  "highlight": {
-    "title": "What decides the cost of an app",
-    "paragraphs": [
-      "Two apps that look alike on the phone can cost very different amounts to build. Most of the difference is in what happens behind the screens: payments, live tracking, and the admin panel your staff will use every day.",
-      "If your budget is limited, start with the one job customers need most, such as booking a slot or repeating an order. Launch that, see how people use it, then add the rest."
-    ],
-    "points": [
-      "How many types of user there are, such as customer, driver and shop staff",
-      "Online payments, live location or chat",
-      "Links to billing or stock software you already use",
-      "How much your team needs to manage from the admin panel",
-      "App store accounts: Apple charges every year, Google charges once"
-    ]
-  }
+  ]
 }

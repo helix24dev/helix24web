@@ -50,6 +50,14 @@ const servicePageFields = [
   ]),
   obj('servicesSection', 'Services heading', [str('title', 'Heading'), opt(text('intro', 'Intro'))]),
   list('services', 'Service cards', card([opt(strings('points', 'Bullet points'))]), { summary: '{{fields.title}}', collapsed: true }),
+  opt(obj('showcase', 'Our work (optional)', [
+    str('title', 'Heading'), opt(text('intro', 'Intro')),
+    list('items', 'Projects', [
+      opt(str('label', 'Small label')), str('title', 'Title', { hint: 'Name a client only with their written permission.' }), text('text', 'Text'), strings('points', 'Checklist'),
+      opt(str('gainTitle', 'Benefit heading')), opt(text('gain', 'Benefit')),
+    ], { summary: '{{fields.title}}', collapsed: true }),
+    opt(obj('link', 'Link (optional)', [opt(str('label', 'Text')), opt(link())])),
+  ], { collapsed: true })),
   opt(obj('highlight', 'Highlight box (optional)', [opt(str('title', 'Heading')), opt(paragraphs('paragraphs', 'Paragraphs')), opt(strings('points', 'Checklist')), opt(obj('link', 'Link (optional)', [opt(str('label', 'Text')), opt(link())]))], { collapsed: true })),
   opt(str('stepsTitle', 'Process heading')),
   opt(list('steps', 'Process steps', [str('title', 'Step'), text('text', 'Text')], { summary: '{{fields.title}}', collapsed: true })),
@@ -65,7 +73,7 @@ const SERVICE_FILES = [
   ['web-development', 'Website Development'],
   ['ecommerce-development', 'E-Commerce Websites'],
   ['mobile-app-development', 'Mobile App Development'],
-  ['custom-software-development', 'Custom Software Development'],
+  ['custom-software-development', 'Custom ERP & Software'],
   ['branding-design', 'Branding & Design'],
 ];
 

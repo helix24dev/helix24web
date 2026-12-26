@@ -8,8 +8,8 @@
 - [Social Media Marketing](https://helix24.in/social-media-marketing): Instagram and Facebook content, Reels, community management, Meta Ads and WhatsApp lead funnels
 - [Website Development](https://helix24.in/web-development): Fast Next.js websites, web applications and CMS
 - [E-Commerce Development](https://helix24.in/ecommerce-development): Shopify, WooCommerce and headless online stores
-- [Mobile App Development](https://helix24.in/mobile-app-development): iOS, Android and Flutter apps
-- [Custom Software Development](https://helix24.in/custom-software-development): Billing, stock, job tracking and reporting systems for businesses
+- [Mobile App Development](https://helix24.in/mobile-app-development): iPhone, Android and web apps for customers and staff
+- [Custom ERP & Software Development](https://helix24.in/custom-software-development): Billing, stock, branch, workshop and online order systems for businesses
 - [Branding & Design](https://helix24.in/branding-design): Logo, brand identity, UI/UX and video creatives
 
 ## Locations
