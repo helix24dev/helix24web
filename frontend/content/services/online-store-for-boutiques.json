@@ -1,0 +1,200 @@
+{
+  "seo": {
+    "title": "Online Store for Boutiques in Kerala | Helix24",
+    "description": "An online store for boutiques and fashion shops in Kerala. Customers pay by UPI, card or cash on delivery, and you run every order from your phone."
+  },
+  "breadcrumb": "Online Store for Boutiques",
+  "schema": {
+    "name": "Online Store for Boutiques & Fashion Shops",
+    "serviceType": "Online Store Platform",
+    "areaServed": [
+      "Kochi",
+      "Kerala",
+      "India"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Sarees · Kurtas · Jewellery · Kidswear",
+    "title": "Online Store for Boutiques & Fashion Shops in",
+    "highlight": "Kerala",
+    "intro": "Customers see your products, choose a size and pay, without waiting for a reply on chat. You get one list of orders to pack and send. It runs on our own platform, and our team helps you set it up.",
+    "primaryLabel": "Ask About a Store",
+    "primaryHref": "/contact",
+    "secondaryLabel": "See the Screens",
+    "secondaryHref": "#online-store-for-boutiques-screens",
+    "whatsappMessage": "Hi Helix24, I would like to ask about an online store for my shop."
+  },
+  "servicesSection": {
+    "title": "What you get",
+    "intro": "Many small fashion shops already sell on Instagram and WhatsApp. The store gives those customers somewhere to order."
+  },
+  "services": [
+    {
+      "icons": [
+        "3d-shopping-bags"
+      ],
+      "title": "A Store in Your Name",
+      "text": "Your name, photos and colours at your own web address. Choose one of four looks and change it later without adding your products again."
+    },
+    {
+      "icons": [
+        "3d-package"
+      ],
+      "title": "Sizes, Colours & Stock",
+      "text": "Each size and colour has its own stock. A piece is held when someone orders it, so the last one isn't sold twice."
+    },
+    {
+      "icons": [
+        "logo-razorpay"
+      ],
+      "title": "UPI, Cards & Cash on Delivery",
+      "text": "Online payments go to your own Razorpay account and then to your bank. We never hold your money."
+    },
+    {
+      "icons": [
+        "3d-delivery-truck"
+      ],
+      "title": "Labels, Invoices & Tracking",
+      "text": "Print the address label, packing slip and GST invoice for one parcel or for the whole day. Customers follow the order on their own page."
+    },
+    {
+      "icons": [
+        "3d-page-facing-up"
+      ],
+      "title": "Returns & Refunds",
+      "text": "Customers ask for a return on their order page. You accept or refuse, and refund online payments from the same screen."
+    },
+    {
+      "icons": [
+        "logo-meta",
+        "logo-analytics"
+      ],
+      "title": "Made for Instagram Ads",
+      "text": "Connect your Meta Pixel and Google Analytics. Your sales report shows which ad brought each order, when the ad link is tagged."
+    }
+  ],
+  "screens": {
+    "title": "See how it works",
+    "intro": "What your customer sees, and what you see. These are sample stores with sample orders.",
+    "items": [
+      {
+        "image": "/assets/store/storefront.webp",
+        "alt": "Home page of a sample saree store on a phone",
+        "title": "They open your store",
+        "text": "From your Instagram, your WhatsApp or an ad. There is no app to install."
+      },
+      {
+        "image": "/assets/store/payment.webp",
+        "alt": "Payment page on a phone with UPI, card, net banking and cash on delivery",
+        "title": "They order and pay",
+        "text": "By UPI, card or net banking. You decide whether to offer cash on delivery."
+      },
+      {
+        "image": "/assets/store/owner-home.webp",
+        "alt": "Store owner's home screen showing sales and orders to pack",
+        "title": "You see what to do next",
+        "text": "The first screen lists the orders to call, pack or send today."
+      },
+      {
+        "image": "/assets/store/sales-report.webp",
+        "alt": "Sales report on a phone showing orders from each ad",
+        "title": "You see what sells",
+        "text": "Sales by product, size and ad, for any dates you choose."
+      }
+    ]
+  },
+  "highlight": {
+    "title": "Our platform or Shopify?",
+    "paragraphs": [
+      "Our platform is made for shops in India that sell mostly through Instagram, WhatsApp and ads. You manage it from your phone, and you talk to a team in Kochi when you need help.",
+      "Shopify is the better choice if you need its large range of add-on apps, or want to sell in several countries and currencies. We build Shopify and WooCommerce stores too, so we can tell you which one suits you."
+    ],
+    "points": [
+      "You sell to customers in India, in rupees",
+      "You want to offer cash on delivery and check those orders first",
+      "You would rather run the shop from a phone",
+      "You run Instagram ads, or plan to",
+      "You don't want to look after a website yourself"
+    ],
+    "link": {
+      "label": "See Shopify and WooCommerce stores",
+      "href": "/ecommerce-development"
+    }
+  },
+  "stepsTitle": "How your store gets set up",
+  "steps": [
+    {
+      "title": "Tell us what you sell",
+      "text": "We give you both prices, the setup fee and the running price, before you decide."
+    },
+    {
+      "title": "Choose a name and look",
+      "text": "Your name goes on the store and the invoices. The look can be changed at any time."
+    },
+    {
+      "title": "Add products and payments",
+      "text": "Add photos, prices and stock, then your GSTIN and Razorpay details. You can start with one product."
+    },
+    {
+      "title": "We check it and open it",
+      "text": "Our team goes through the store with you before customers can order."
+    }
+  ],
+  "related": [
+    {
+      "label": "Instagram & Facebook marketing",
+      "href": "/social-media-marketing"
+    },
+    {
+      "label": "Shopify & WooCommerce stores",
+      "href": "/ecommerce-development"
+    },
+    {
+      "label": "Google Ads & SEO",
+      "href": "/digital-marketing-seo"
+    },
+    {
+      "label": "Custom ERP & software",
+      "href": "/custom-software-development"
+    }
+  ],
+  "faqTitle": "Online store FAQs",
+  "faqs": [
+    {
+      "q": "How much does an online store for a boutique cost?",
+      "a": "There is a setup fee, paid once, and a running price to keep the store online. The setup fee includes your own web address for the first year. Razorpay takes its own fee from online payments, and you pay your courier directly. Tell us what you sell and we will give you both of our prices before you decide."
+    },
+    {
+      "q": "I already sell on Instagram and WhatsApp. Do I need a store?",
+      "a": "Not always. If you get a few orders a week, chat may be enough. A store helps when you keep answering the same questions about price and size, lose track of addresses and payment screenshots, or get orders at night when nobody can reply. You can still talk to customers on WhatsApp."
+    },
+    {
+      "q": "Where does the money from my sales go?",
+      "a": "Online payments go to your own Razorpay account, and Razorpay sends the money to your bank. If you don't have an account yet, you can start with cash on delivery."
+    },
+    {
+      "q": "Can I offer cash on delivery?",
+      "a": "Yes. Cash on delivery orders wait for you to call and confirm before you pack them, which helps you catch fake orders. You can also set the largest order that can be paid in cash."
+    },
+    {
+      "q": "Do you deliver the parcels?",
+      "a": "No. You choose the courier and pay them directly. You print the label, hand over the parcel and enter the tracking number, and your customer sees it on their order page."
+    },
+    {
+      "q": "Can I use my own web address?",
+      "a": "Yes. The first year is included in the setup fee. If you already own an address, we can connect it to your store."
+    },
+    {
+      "q": "Is it only for clothes?",
+      "a": "No. It suits most things you can send in a parcel, such as jewellery, bags, toys and home goods. You can open with one product and add more at any time."
+    },
+    {
+      "q": "Will an online store bring me customers?",
+      "a": "Not by itself. It gives people a place to order, but you still need to share the link on Instagram, WhatsApp and in your ads. If you want help with that, we can run your ads as a separate service."
+    }
+  ],
+  "contact": {
+    "title": "Tell us what you sell",
+    "text": "Share your Instagram page or a few photos, and we will explain how to start and what it costs."
+  }
+}

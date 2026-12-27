@@ -107,7 +107,11 @@
         "gainTitle": "What the shop gets",
         "gain": "A home screen that says what to do next: call, pack or send. It works on a phone as well as a computer."
       }
-    ]
+    ],
+    "link": {
+      "label": "See the online store for boutiques",
+      "href": "/online-store-for-boutiques"
+    }
   },
   "highlight": {
     "title": "Ready-made ERP or custom?",

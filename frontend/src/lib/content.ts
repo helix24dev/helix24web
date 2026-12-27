@@ -15,6 +15,7 @@ import webJson from '../../content/services/web-development.json';
 import ecomJson from '../../content/services/ecommerce-development.json';
 import appJson from '../../content/services/mobile-app-development.json';
 import softwareJson from '../../content/services/custom-software-development.json';
+import storeJson from '../../content/services/online-store-for-boutiques.json';
 import brandJson from '../../content/services/branding-design.json';
 import kochiJson from '../../content/locations/kochi.json';
 import kozhikodeJson from '../../content/locations/kozhikode.json';
@@ -83,6 +84,8 @@ export type ServicePageContent = {
   hero: { eyebrow: string; title: string; highlight?: string; intro: string; primaryLabel: string; primaryHref: string; secondaryLabel?: string; secondaryHref?: string; whatsappMessage?: string };
   servicesSection: { title: string; intro?: string };
   services: Card[];
+  /** Phone screenshots in a row */
+  screens?: { title: string; intro?: string; items: { image: string; alt: string; title: string; text: string }[] };
   /** Work we can show without naming the client */
   showcase?: { title: string; intro?: string; items: { label?: string; title: string; text: string; points: string[]; gainTitle?: string; gain?: string }[]; link?: LinkItem };
   highlight?: { title: string; paragraphs: string[]; points: string[]; link?: LinkItem };
@@ -140,6 +143,7 @@ export const SERVICE_PAGES = {
   'ecommerce-development': ecomJson,
   'mobile-app-development': appJson,
   'custom-software-development': softwareJson,
+  'online-store-for-boutiques': storeJson,
   'branding-design': brandJson,
 } as Record<string, ServicePageContent>;
 

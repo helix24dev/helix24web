@@ -39,6 +39,24 @@ export default function ServicePage({ c, path }: { c: ServicePageContent; path: 
           <CardGrid items={c.services} />
         </section>
 
+        {!!c.screens?.items?.length && (
+          <section id={`${id}-screens`} aria-labelledby={`${id}-screens-title`} className="scroll-mt-28 space-y-10">
+            <SectionHeading id={`${id}-screens-title`} title={c.screens.title} intro={c.screens.intro} />
+            <ul className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-10 sm:gap-8">
+              {c.screens.items.map((s) => (
+                <li key={s.title} className="space-y-4">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={s.image} alt={s.alt} width={600} height={1304} loading="lazy" className="w-full max-w-[260px] h-auto mx-auto rounded-[1.75rem] border-4 border-slate-900 shadow-lg" />
+                  <div className="space-y-1 max-w-[260px] mx-auto">
+                    <h3 className="text-base sm:text-lg font-bold text-white font-heading">{s.title}</h3>
+                    <p className="text-sm text-purple-200 leading-relaxed">{s.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {!!c.showcase?.items?.length && (
           <section aria-labelledby={`${id}-showcase-title`} className="space-y-10">
             <div id={`${id}-showcase`} className="scroll-mt-28">

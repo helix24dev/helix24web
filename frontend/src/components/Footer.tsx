@@ -50,6 +50,7 @@ export default function Footer() {
             <li><Link href="/social-media-marketing" className="hover:text-white transition-colors">Social Media Marketing</Link></li>
             <li><Link href="/web-development" className="hover:text-white transition-colors">Website Development</Link></li>
             <li><Link href="/ecommerce-development" className="hover:text-white transition-colors">E-Commerce Websites</Link></li>
+            <li><Link href="/online-store-for-boutiques" className="hover:text-white transition-colors">Online Store for Boutiques</Link></li>
             <li><Link href="/mobile-app-development" className="hover:text-white transition-colors">Mobile App Development</Link></li>
             <li><Link href="/custom-software-development" className="hover:text-white transition-colors">Custom ERP &amp; Software</Link></li>
             <li><Link href="/branding-design" className="hover:text-white transition-colors">Branding &amp; Design</Link></li>

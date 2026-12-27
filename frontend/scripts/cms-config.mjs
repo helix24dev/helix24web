@@ -50,6 +50,10 @@ const servicePageFields = [
   ]),
   obj('servicesSection', 'Services heading', [str('title', 'Heading'), opt(text('intro', 'Intro'))]),
   list('services', 'Service cards', card([opt(strings('points', 'Bullet points'))]), { summary: '{{fields.title}}', collapsed: true }),
+  opt(obj('screens', 'Phone screenshots (optional)', [
+    str('title', 'Heading'), opt(text('intro', 'Intro')),
+    list('items', 'Screenshots', [{ name: 'image', label: 'Picture', widget: 'image' }, str('alt', 'What the picture shows'), str('title', 'Title'), text('text', 'Text')], { summary: '{{fields.title}}', collapsed: true }),
+  ], { collapsed: true })),
   opt(obj('showcase', 'Our work (optional)', [
     str('title', 'Heading'), opt(text('intro', 'Intro')),
     list('items', 'Projects', [
@@ -72,6 +76,7 @@ const SERVICE_FILES = [
   ['social-media-marketing', 'Social Media Marketing'],
   ['web-development', 'Website Development'],
   ['ecommerce-development', 'E-Commerce Websites'],
+  ['online-store-for-boutiques', 'Online Store for Boutiques'],
   ['mobile-app-development', 'Mobile App Development'],
   ['custom-software-development', 'Custom ERP & Software'],
   ['branding-design', 'Branding & Design'],
